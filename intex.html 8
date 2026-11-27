@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>product report</title>
+        <style>
+            body{
+                background-color: #e6f2ff;
+                font-family: Arial, sans-serif;
+            }
+            product{
+                background-color: white;
+                width: 400px;
+                margin: 40px auto;
+                padding: 25px;
+                text-align: center;
+                border: 2px solid #336699;
+            }
+            h1{
+                color: #336699;
+            }
+            img{                                                                                      
+                width: 200px;
+                height: 150px;
+            }
+            p{
+              color: #444;
+              line-height: 1.6;
+            }
+            price{
+                color: green;
+                font-size: 22px;
+                font-weight: bold;
+            }
+            </style>
+    </head>
+    <body>
+        <div class="product">
+            <h1>product report</h1>
+            <img src="https://placehold.co/200px 150?text=smartphone">
+            <h2>smartphone</h2>
+            <p>
+                this smartphone provides excellent performance,a high-quality camera,and long battery life.
+            </p>
+            <p class="price">price:Rs.15,000</p>
+        </div>
+    </body>
+</html>
